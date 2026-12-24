@@ -1,0 +1,14 @@
+{
+  "name": "clinic-wave",
+  "version": "0.1.0",
+  "description": "Compare branch sales, check missed appointments and review campaign returns using your Clinic Wave reports.",
+  "author": {
+    "name": "Clinic Wave",
+    "email": "hello@clinicwave.com",
+    "url": "https://clinicwave.com"
+  },
+  "homepage": "https://clinicwave.com/ai-connectors",
+  "privacyPolicyUrl": "https://clinicwave.com/privacy#ai-connectors",
+  "license": "UNLICENSED",
+  "keywords": ["clinic-wave", "reporting", "appointments", "sales", "marketing"]
+}

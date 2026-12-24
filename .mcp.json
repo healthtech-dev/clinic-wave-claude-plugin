@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clinic-wave": {
+      "type": "http",
+      "url": "https://mcp.clinicwave.com/mcp"
+    }
+  }
+}
