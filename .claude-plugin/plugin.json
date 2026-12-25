@@ -1,5 +1,6 @@
 {
   "name": "clinic-wave",
+  "displayName": "Clinic Wave",
   "version": "0.1.0",
   "description": "Compare branch sales, check missed appointments and review campaign returns using your Clinic Wave reports.",
   "author": {
@@ -8,7 +9,9 @@
     "url": "https://clinicwave.com"
   },
   "homepage": "https://clinicwave.com/ai-connectors",
+  "repository": "https://github.com/healthtech-dev/clinic-wave-claude-plugin",
   "privacyPolicyUrl": "https://clinicwave.com/privacy#ai-connectors",
-  "license": "UNLICENSED",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
   "keywords": ["clinic-wave", "reporting", "appointments", "sales", "marketing"]
 }

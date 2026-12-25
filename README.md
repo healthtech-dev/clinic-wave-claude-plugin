@@ -19,3 +19,7 @@ If you cannot connect, confirm the clinic address with your administrator. If a 
 Ask for business totals and avoid entering patient details. Claude receives only the tool results needed to answer your question. Use an approved workspace and follow your organization's data-sharing policy.
 
 [Setup guide](https://clinicwave.com/ai-connectors) · [Privacy](https://clinicwave.com/privacy#ai-connectors) · [Terms](https://clinicwave.com/terms) · [Support](https://clinicwave.com/support)
+
+## License
+
+MIT. See [LICENSE](LICENSE).
